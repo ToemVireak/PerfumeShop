@@ -1,0 +1,8 @@
+{
+  "name": "Perfume Shop",
+  "description": "A modern luxury perfume catalog and product management dashboard with real database storage and WhatsApp and Telegram ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
